@@ -7,7 +7,7 @@
     <!-- Homepage -->
     <url>
         <loc>https://www.naqlafshksa.com/</loc>
-        <lastmod>2026-11-20</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.00</priority>
     </url>
@@ -161,7 +161,7 @@
     <!-- Riyadh Sectors -->
     <url>
         <loc>https://www.naqlafshksa.com/areas/furniture-moving-north-riyadh/</loc>
-        <lastmod>2026-11-20</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
@@ -187,7 +187,7 @@
     <!-- Neighborhoods Hub & 8 Live Neighborhoods -->
     <url>
         <loc>https://www.naqlafshksa.com/areas/</loc>
-        <lastmod>2026-11-20</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
@@ -239,6 +239,30 @@
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/areas/furniture-moving-hayu-alarid-riyadh/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/areas/furniture-moving-hayu-alqairawan-riyadh/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/areas/furniture-moving-hayu-alrabie-riyadh/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.70</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/areas/furniture-moving-hayu-alnada-riyadh/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.70</priority>
+    </url>
 
     <!-- Blog Hub & 6 Live Articles -->
     <url>
@@ -261,7 +285,7 @@
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/blog/how-to-choose-best-furniture-moving-company-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.75</priority>
     </url>

@@ -17,7 +17,11 @@ const areaPages = [
     'furniture-moving-hayu-hittin-riyadh/index.html',
     'furniture-moving-hayu-alolaya-riyadh/index.html',
     'furniture-moving-hayu-alrawdah-riyadh/index.html',
-    'furniture-moving-hayu-almonsiyah-riyadh/index.html'
+    'furniture-moving-hayu-almonsiyah-riyadh/index.html',
+    'furniture-moving-hayu-alarid-riyadh/index.html',
+    'furniture-moving-hayu-alqairawan-riyadh/index.html',
+    'furniture-moving-hayu-alrabie-riyadh/index.html',
+    'furniture-moving-hayu-alnada-riyadh/index.html'
 ];
 
 function extractCleanSentences(filePath) {
