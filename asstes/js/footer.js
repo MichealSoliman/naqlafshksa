@@ -73,7 +73,7 @@
             { title: "نقل أثاث فلل بالرياض", slug: "villa-furniture-moving-riyadh/", icon: "fas fa-home" },
             { title: "نقل عفش خارج الرياض", slug: "furniture-moving-outside-riyadh/", icon: "fas fa-route" },
             { title: "نقل مكاتب وشركات بالرياض", slug: "office-commercial-moving-riyadh/", icon: "fas fa-building" },
-            { title: "ونش رفع أثاث بالرياض", slug: "crane-winch-furniture-lifting-riyadh/", icon: "fas fa-arrow-up" },
+            { title: "رفع وتنزيل العفش بالرياض", slug: "crane-winch-furniture-lifting-riyadh/", icon: "fas fa-arrow-up" },
             { title: "أسعار نقل العفش بالرياض", slug: "furniture-moving-prices-riyadh/", icon: "fas fa-calculator" }
         ],
 
