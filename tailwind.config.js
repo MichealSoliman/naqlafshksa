@@ -17,6 +17,9 @@ module.exports = {
     "./office-commercial-moving-riyadh/**/*.html",
     "./villa-furniture-moving-riyadh/**/*.html",
     "./wanet-furniture-moving-riyadh/**/*.html",
+    "./furniture-moving-workers-riyadh/**/*.html",
+    "./cities/**/*.html",
+    "./cheap-furniture-moving-riyadh/**/*.html",
     "./src/**/*.{html,js}",
     "./asstes/**/*.js"
   ],

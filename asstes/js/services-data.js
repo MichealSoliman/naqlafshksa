@@ -82,6 +82,20 @@ const SITE_SERVICES = [
         slug: "furniture-moving-prices-riyadh/",
         icon: "fas fa-calculator",
         badge: "دليل الأسعار"
+    },
+    {
+        title: "عمال نقل عفش بالرياض",
+        desc: "فريق عمال مدرب للتحميل والتنزيل مع نجار وفني تكييف",
+        slug: "furniture-moving-workers-riyadh/",
+        icon: "fas fa-people-carry",
+        badge: "فريق مدرب"
+    },
+    {
+        title: "أرخص شركة نقل عفش بالرياض",
+        desc: "نقل عفش رخيص بخيارات اقتصادية وعرض سعر واضح بدون رسوم خفية",
+        slug: "cheap-furniture-moving-riyadh/",
+        icon: "fas fa-tags",
+        badge: "أسعار اقتصادية"
     }
 ];
 

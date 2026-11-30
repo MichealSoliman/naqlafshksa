@@ -7,7 +7,7 @@
     <!-- Homepage -->
     <url>
         <loc>https://www.naqlafshksa.com/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-20</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.00</priority>
     </url>
@@ -15,7 +15,7 @@
     <!-- General & Legal Pages -->
     <url>
         <loc>https://www.naqlafshksa.com/services.html</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
@@ -41,7 +41,7 @@
     <!-- Core Services -->
     <url>
         <loc>https://www.naqlafshksa.com/furniture-disassembly-and-reassembly-in-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.80</priority>
     </url>
@@ -59,13 +59,13 @@
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/furniture-packaging-wrapping-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/furniture-storage-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.80</priority>
     </url>
@@ -77,25 +77,25 @@
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/villa-furniture-moving-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/furniture-moving-outside-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/office-commercial-moving-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/crane-winch-furniture-lifting-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.80</priority>
     </url>
@@ -106,40 +106,118 @@
         <priority>0.85</priority>
     </url>
 
+    <!-- New Service Pages -->
+    <url>
+        <loc>https://www.naqlafshksa.com/furniture-moving-workers-riyadh/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/cheap-furniture-moving-riyadh/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+    <!-- Intercity Routes from Riyadh -->
+    <url>
+        <loc>https://www.naqlafshksa.com/cities/riyadh-to-jeddah/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/cities/riyadh-to-dammam/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/cities/riyadh-to-khobar/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/cities/riyadh-to-makkah/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/cities/riyadh-to-madinah/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/cities/riyadh-to-qassim/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
+    <!-- Riyadh Sectors -->
+    <url>
+        <loc>https://www.naqlafshksa.com/areas/furniture-moving-north-riyadh/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/areas/furniture-moving-east-riyadh/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/areas/furniture-moving-west-riyadh/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.naqlafshksa.com/areas/furniture-moving-south-riyadh/</loc>
+        <lastmod>2026-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
     <!-- Neighborhoods Hub & 8 Live Neighborhoods -->
     <url>
         <loc>https://www.naqlafshksa.com/areas/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-20</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/areas/furniture-moving-hayu-almalqa-riyadh/</loc>
-        <lastmod>2026-11-12</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/areas/hayu-alyasmeen/</loc>
-        <lastmod>2026-11-12</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/areas/furniture-moving-hayu-alnarjis-riyadh/</loc>
-        <lastmod>2026-11-12</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/areas/furniture-moving-hayu-alsahafa-riyadh/</loc>
-        <lastmod>2026-11-12</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/areas/furniture-moving-hayu-hittin-riyadh/</loc>
-        <lastmod>2026-11-12</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
@@ -151,13 +229,13 @@
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/areas/furniture-moving-hayu-alrawdah-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://www.naqlafshksa.com/areas/furniture-moving-hayu-almonsiyah-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>

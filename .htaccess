@@ -28,6 +28,9 @@ Options -Indexes
     # B. Canonicalize /index.html -> / (prevents duplicate homepage/directory indexing)
     RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /(.*)index\.html\ HTTP/ [NC]
     RewriteRule ^(.*)index\.html$ https://www.naqlafshksa.com/$1 [R=301,L]
+
+    # C. City route pages moved to /cities/ (old: /furniture-moving-outside-riyadh/riyadh-to-*/)
+    RewriteRule ^furniture-moving-outside-riyadh/(riyadh-to-[a-z]+)/?$ https://www.naqlafshksa.com/cities/$1/ [R=301,L]
 </IfModule>
 
 # 4. Custom 404 Error Page
