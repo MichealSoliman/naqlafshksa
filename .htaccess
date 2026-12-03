@@ -31,6 +31,9 @@ Options -Indexes
 
     # C. City route pages moved to /cities/ (old: /furniture-moving-outside-riyadh/riyadh-to-*/)
     RewriteRule ^furniture-moving-outside-riyadh/(riyadh-to-[a-z]+)/?$ https://www.naqlafshksa.com/cities/$1/ [R=301,L]
+
+    # D. Legacy blog URLs from the old site (blog/post1.html, post3.html ...) -> blog index
+    RewriteRule ^blog/post[0-9]+\.html$ https://www.naqlafshksa.com/blog/ [R=301,L]
 </IfModule>
 
 # 4. Custom 404 Error Page
